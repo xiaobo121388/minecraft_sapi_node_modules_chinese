@@ -2,7 +2,7 @@
   "name": "minecraft-sapi-docs",
   "version": "1.0.0",
   "description": "Minecraft Bedrock Script API 补全文档（TypeScript 类型声明）",
-  "private": true,
+  "license": "MIT",
   "dependencies": {
     "@minecraft/server": "latest",
     "@minecraft/server-ui": "latest",
